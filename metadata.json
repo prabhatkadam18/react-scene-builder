@@ -1,0 +1,9 @@
+{
+  "name": "React Scene Builder",
+  "description": "A production-grade, OBS-style Scene Builder and Editor using React, Jotai, and WebGL (PixiJS). Features multi-layer compositing, real-time video effects, and MediaStream output.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ]
+}
